@@ -1,0 +1,19 @@
+create token in git hub if not done before or it expired
+
+Create repository in git hub
+
+git init
+
+git add .
+
+git commit -m ""
+
+git remote add origin https://github.com/Computer-Lab-Space/Android-JellyFish-CallAndSave
+
+git branch -M main
+
+git remote set-url origin https://github.com/Computer-Lab-Space/Android-JellyFish-CallAndSave
+
+git pull --rebase origin main
+
+git push -u origin main
